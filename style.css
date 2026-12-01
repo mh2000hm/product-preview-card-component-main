@@ -1,0 +1,146 @@
+*,
+*::before,
+*::after {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --Green-500: hsl(158, 36%, 37%);
+  --Green-700: hsl(158, 42%, 18%);
+  --Black: hsl(212, 21%, 14%);
+  --Grey: hsl(228, 12%, 48%);
+  --Cream: hsl(30, 38%, 92%);
+  --White: hsl(0, 0%, 100%);
+}
+
+.text-preset-1 {
+  font-family: "Fraunces";
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 100%;
+}
+
+.text-preset-2 {
+  font-family: "Montserrat";
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 110%;
+}
+
+.text-preset-3 {
+  font-family: "Montserrat";
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 160%;
+}
+
+.text-preset-4 {
+  font-family: "Montserrat";
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 120%;
+  letter-spacing: 0.3125rem;
+}
+
+.text-preset-5 {
+  font-family: "Montserrat";
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 120%;
+}
+
+body {
+  background-color: var(--Cream);
+  font-family: "Montserrat", Arial, sans-serif;
+  font-size: 0.875rem;
+  font-weight: 500;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+.product-preview-card {
+  background-color: var(--White);
+  border-radius: 8px;
+  margin-top: 5rem;
+  margin-inline: 0.75rem;
+  overflow: hidden;
+}
+
+.product-img {
+  display: block;
+  object-fit: cover;
+  object-position: center;
+  width: 100%;
+}
+
+.card-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 2rem;
+}
+
+.product-title {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.product-category {
+  color: var(--Grey);
+}
+
+.product-name {
+  color: var(--Black);
+}
+
+.product-description {
+  color: var(--Grey);
+}
+
+.product-price {
+  width: fit-content;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.price-after-discount {
+  color: var(--Green-500);
+}
+
+.price-before-discount {
+  color: var(--Grey);
+}
+
+.add-to-cart {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: var(--Green-500);
+  color: var(--White);
+  width: 100%;
+  padding-block: 1rem;
+  border: none;
+  border-radius: 8px;
+}
+
+.cart-icon {
+  width: 18px;
+  height: 18px;
+}
+
+
+.attribution { font-size: 0.6875rem; text-align: center; }
+.attribution a { color: hsl(228, 45%, 44%); }

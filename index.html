@@ -4,29 +4,47 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+
   <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
   
   <title>Frontend Mentor | Product preview card component</title>
 
-  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
-  <style>
-    .attribution { font-size: 0.6875rem; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
-  </style>
+  <link rel="stylesheet" href="./style.css">
 </head>
 <body>
+  <main>
+    <div class="product-preview-card">
+      <img src="./images/image-product-mobile.jpg" alt="Promotional image of perfume product" class="product-img">
 
-  Perfume
+      <div class="card-content">
+        <div class="product-title">
+          <p class="text-preset-4 product-category">PERFUME</p>
 
-  Gabrielle Essence Eau De Parfum
+          <h1 class="text-preset-1 product-name">Gabrielle Essence Eau De Parfum</h1>
 
-  A floral, solar and voluptuous interpretation composed by Olivier Polge, 
-  Perfumer-Creator for the House of CHANEL.
+          <p class="text-preset-3 product-description">A floral, solar and voluptuous interpretation composed by Olivier Polge, 
+          Perfumer-Creator for the House of CHANEL.</p>
+        </div>
 
-  $149.99
-  $169.99
+        <div class="product-price">
+          <p class="text-preset-1 price-after-discount">$149.99</p>
+          <p class="text-preset-5 price-before-discount">$169.99</p>
+        </div>
 
-  Add to Cart
+        <button class="add-to-cart">
+          <img src="./images/icon-cart.svg" alt="Cart icon vector image" class="cart-icon">
+          <p class="text-preset-2">Add to Cart</p>
+        </button>
+      </div>
+
+    </div>
+  </main>
   
   <footer class="attribution">
     Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
